@@ -1,0 +1,6 @@
+{
+  "name": "The Clothing Planet",
+  "description": "Premium e-commerce website for The Clothing Planet, offering elegant saris, chic kurtis, nightwear, and ladies' pants.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
